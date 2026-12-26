@@ -1,0 +1,7 @@
+out/
+obj/
+bin/
+lib/
+.vs/
+*.user
+*.pdb
